@@ -1,0 +1,9 @@
+[questions.team]
+type = "choice"
+instructions = "Which team should handle this message?"
+
+[questions.team.criteria]
+billing = "Payments, invoices and refunds"
+technical = "Technical issues and outages"
+sales = "Product questions and new purchases"
+other = "Other topics"

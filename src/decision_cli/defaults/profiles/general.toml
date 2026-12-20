@@ -1,0 +1,4 @@
+[questions.intent]
+type = "choice"
+instructions = "What is the main purpose of the message?"
+criteria = ["question", "request for action", "statement", "other"]

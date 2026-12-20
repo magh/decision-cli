@@ -1,0 +1,10 @@
+[questions.tool]
+type = "choice"
+instructions = "Which tool best handles this request?"
+
+[questions.tool.criteria]
+stocks = "Stock prices and financial information"
+weather = "Weather forecasts"
+calendar = "Events, appointments and scheduling"
+todo = "Tasks and to-do lists"
+other = "None of these tools apply"

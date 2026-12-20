@@ -1,0 +1,32 @@
+[project]
+name = "decision-cli"
+version = "0.4.0"
+description = "Ask typed questions about text using TOML profiles and configurable decision providers"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+decision-cli = "decision_cli.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "bandit>=1.9.4",
+    "mypy>=2.5.0",
+    "pytest>=8",
+    "ruff>=0.11",
+]
+
+[tool.uv]
+default-groups = []
+
+[tool.mypy]
+check_untyped_defs = true
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

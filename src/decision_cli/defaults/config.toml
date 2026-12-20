@@ -1,0 +1,22 @@
+provider = "local"
+timeout = 30
+profiles_dir = "profiles"
+default_profile = "general"
+json = false
+
+[providers.local]
+endpoint = "http://127.0.0.1:8484/v1/systemone"
+health = "http://127.0.0.1:8484/health"
+
+[providers.typesafe]
+endpoint = "https://api.typesafe.ai/v1/systemone"
+model = "jev-1.16.0"
+api_key_env = "TYPESAFE_API_KEY"
+auth = "bearer"
+
+[providers.gemini]
+endpoint = "https://generativelanguage.googleapis.com/v1beta/decisions"
+model = "gemini-decision-2"
+input_field = "input"
+api_key_env = "GEMINI_API_KEY"
+auth = "x-goog-api-key"

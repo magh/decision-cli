@@ -1,0 +1,13 @@
+[questions.category]
+type = "choice"
+instructions = "What is the primary purpose of this email?"
+criteria = ["personal", "work", "invoice", "newsletter", "advertisement", "other"]
+
+[questions.urgency]
+type = "score"
+instructions = "How urgent is this email?"
+criteria = ["low", "normal", "high", "critical"]
+
+[questions.reply]
+type = "noul"
+instructions = "Does the sender explicitly request a reply?"
